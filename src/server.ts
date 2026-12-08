@@ -20,7 +20,7 @@ app.set("trust proxy", 1); //In Render, it helps Express identify the original H
 app.use(helmet());
 app.use(
   cors({
-    origin: env.CLIENT_ORIGIN,
+    origin: [env.CLIENT_ORIGIN, "http://localhost:5173"],
     credentials: true,
   }),
 );
